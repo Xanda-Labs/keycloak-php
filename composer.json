@@ -1,0 +1,33 @@
+{
+    "name": "deron/keycloak-php",
+    "description": "Framework-free Keycloak migration core: OIDC login, token verification, user linking and user/password import.",
+    "version": "1.0.0",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.1",
+        "ext-pdo": "*",
+        "firebase/php-jwt": "^6.10 || ^7.0",
+        "guzzlehttp/guzzle": "^7.8 || ^8.0",
+        "psr/simple-cache": "^2.0 || ^3.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11.0 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Deron\\Keycloak\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Deron\\Keycloak\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit tests"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
